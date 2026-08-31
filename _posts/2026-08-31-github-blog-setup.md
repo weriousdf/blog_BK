@@ -1,6 +1,6 @@
 ---
 title: "GitHub Pages + Chirpy로 TIL 블로그 만들기"
-date: 2026-08-31 20:00:00 +0900
+date: 2026-08-31 10:00:00 +0900
 categories: [TIL, 2026-08]
 tags: [github-pages, jekyll, chirpy, blog]
 ---
@@ -45,7 +45,7 @@ baseurl: "/blog_BK"                  # 저장소 이름, 앞에만 /
 ```markdown
 ---
 title: "글 제목"
-date: 2026-08-31 20:00:00 +0900
+date: 2026-08-31 10:00:00 +0900
 categories: [TIL, 2026-08]
 tags: [python, numpy]
 ---

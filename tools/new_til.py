@@ -67,7 +67,13 @@ def main():
             day = datetime.strptime(args.date, "%Y-%m-%d")
         except ValueError:
             sys.exit("날짜 형식이 잘못됐습니다. YYYY-MM-DD 로 적어 주세요.")
-        stamp = day.strftime("%Y-%m-%d 09:00:00 +0900")
+        # 미래 시각이면 Jekyll이 글을 발행하지 않으므로 현재 시각으로 당긴다
+        now = datetime.now()
+        if day.date() >= now.date():
+            day = now
+            stamp = now.strftime("%Y-%m-%d %H:%M:%S +0900")
+        else:
+            stamp = day.strftime("%Y-%m-%d 09:00:00 +0900")
     else:
         day = datetime.now()
         stamp = day.strftime("%Y-%m-%d %H:%M:%S +0900")
