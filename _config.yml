@@ -150,7 +150,9 @@ assets:
 pwa:
   enabled: true # The option for PWA feature (installable)
   cache:
-    enabled: true # The option for PWA offline cache
+    # false로 두면 서비스워커가 기존 캐시를 지우고 이후로도 캐시하지 않는다.
+    # 캐시가 켜져 있으면 cache-first 동작 때문에 새 글이 바로 반영되지 않는다.
+    enabled: false # The option for PWA offline cache
     # Paths defined here will be excluded from the PWA cache.
     # Usually its value is the `baseurl` of another website that
     # shares the same domain name as the current website.
