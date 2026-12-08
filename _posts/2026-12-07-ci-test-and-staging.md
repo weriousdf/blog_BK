@@ -1,6 +1,6 @@
 ---
-title: "CI 테스트와 staging 환경 만들기"
-date: 2026-12-07 17:00:00 +0900
+title: "CI/CD 1일차 (12.02.)"
+date: 2026-12-02 17:00:00 +0900
 categories: [TIL, 2026-12]
 tags: [ci, pytest, github-actions, staging, branch-protection]
 ---
