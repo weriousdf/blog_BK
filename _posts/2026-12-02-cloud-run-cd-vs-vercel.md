@@ -1,6 +1,6 @@
 ---
 title: "Cloud Run 자동 배포 실습과 Vercel 비교"
-date: 2026-12-02 16:30:00 +0900
+date: 2026-12-01 16:30:00 +0900
 categories: [TIL, 2026-12]
 tags: [cloud-run, vercel, github-actions, ci-cd, vertex-ai]
 ---
